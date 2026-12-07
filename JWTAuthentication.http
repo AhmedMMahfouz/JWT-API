@@ -1,0 +1,11 @@
+@JWTAuthentication_HostAddress = http://localhost:5248
+
+GET {{JWTAuthentication_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{JWTAuthentication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
